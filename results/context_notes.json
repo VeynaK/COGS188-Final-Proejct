@@ -1,0 +1,9 @@
+{
+  "method": "exact shot join on game/event; possession context from nearest prior game-clock event",
+  "known_approximations": [
+    "Same-clock cross-source possession boundaries can be ambiguous",
+    "2016-17 timeout rules are represented only by the saturated 0/1/2+ count",
+    "Timeout charging uses home/away descriptions; ambiguous descriptions and mandatory timeout timing remain approximate",
+    "Foul counting uses event description exclusions and requires manual review"
+  ]
+}

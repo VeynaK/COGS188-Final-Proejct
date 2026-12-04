@@ -1,0 +1,16 @@
+{
+  "states": 84816,
+  "nonterminal_states": 82080,
+  "transitions": 246240,
+  "bellman_residual": 0.0,
+  "episodes": 300000,
+  "seeds": [
+    17,
+    42,
+    188
+  ],
+  "train_possessions": 85599,
+  "test_possessions": 28911,
+  "exact_DP_value": 0.5404400431079702,
+  "scope": "All seven proposed state components, plus a fresh/rebound shot-clock class; timeout consumption follows empirical fixed behavior. Location GLM integrated over train-only location distributions. Margin clipped \u00b19 as proposed."
+}

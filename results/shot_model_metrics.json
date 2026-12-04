@@ -1,0 +1,16 @@
+{
+  "train_shots": 75386,
+  "test_shots": 25759,
+  "selected_numeric_features": [
+    "SHOT_DISTANCE",
+    "t",
+    "margin",
+    "home"
+  ],
+  "C": 1,
+  "cv_log_loss": 0.64924571187055,
+  "test_log_loss": 0.6465054890886647,
+  "test_brier": 0.22725739581510718,
+  "baseline_log_loss": 0.6876987869471467,
+  "unpenalized_refit_AIC": 97894.27445902665
+}

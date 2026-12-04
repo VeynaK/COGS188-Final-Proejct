@@ -1,0 +1,38 @@
+{
+  "seasons": [
+    {
+      "season": 2016,
+      "missed_last_FTs_with_resolved_rebound": 1051,
+      "offensive_rebounds": 155
+    },
+    {
+      "season": 2017,
+      "missed_last_FTs_with_resolved_rebound": 1055,
+      "offensive_rebounds": 157
+    },
+    {
+      "season": 2018,
+      "missed_last_FTs_with_resolved_rebound": 1083,
+      "offensive_rebounds": 150
+    },
+    {
+      "season": 2019,
+      "missed_last_FTs_with_resolved_rebound": 859,
+      "offensive_rebounds": 118
+    },
+    {
+      "season": 2020,
+      "missed_last_FTs_with_resolved_rebound": 868,
+      "offensive_rebounds": 101
+    },
+    {
+      "season": 2021,
+      "missed_last_FTs_with_resolved_rebound": 959,
+      "offensive_rebounds": 140
+    }
+  ],
+  "trials": 5875,
+  "offensive_rebounds": 821,
+  "rate": 0.13974468085106384,
+  "scope": "Last five minutes of fourth quarter and overtime, training seasons only; no close-score filter; technical/flagrant FTs excluded."
+}

@@ -1,0 +1,14 @@
+{
+  "sample_size": 50,
+  "sampling_seed": 188,
+  "review_type": "AI-assisted reading of all 50 sampled event transcripts; not an independent human audit",
+  "points_matching_transcript": 50,
+  "semantic_findings": [
+    "A six-second turnover was labeled normal although the intended offensive tempo is unknown",
+    "A quick2 label included a 13-foot jump shot, not exclusively a rim attempt",
+    "Long possessions with offensive rebounds were labeled hold even though elapsed duration does not establish a deliberate hold strategy",
+    "Zero-clock free-throw sequences require bundling rather than repeated live-clock deductions"
+  ],
+  "action_intent_accuracy": "Not identifiable from event text alone; no accuracy percentage is claimed for intended strategy labels",
+  "context_review": "Foul and timeout reconstruction still has documented same-clock and rule-aggregation approximations"
+}

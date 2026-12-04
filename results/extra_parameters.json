@@ -1,0 +1,10 @@
+{
+  "and_one": 0.06179397740727703,
+  "nonshoot": 0.10276989217163753,
+  "timeout_rates": {
+    "own": 0.15825898033663294,
+    "opp": 0.11878258070108097
+  },
+  "timeout_accuracy_delta": -0.05,
+  "notes": "Timeout effect is observational association, clipped at \u00b10.05; timeout use follows fixed empirical behavior rather than a new optimized action. The scalar and-one estimate is diagnostic; transitions use the conditional and-one GLM."
+}

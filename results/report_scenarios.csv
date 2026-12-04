@@ -1,0 +1,10 @@
+seconds,margin,our_ball,action,value
+8,-2,1,hold,25.63
+8,0,1,hold,71.49
+8,3,0,foul,99.34
+20,-2,1,quick3,27.05
+20,0,1,hold,71.61
+20,3,0,foul,99.59
+60,-2,1,quick2,39.0
+60,0,1,quick2,67.46
+60,3,0,defend,90.23

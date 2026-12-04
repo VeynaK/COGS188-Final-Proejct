@@ -1,0 +1,7 @@
+{
+  "games": 1500,
+  "brier": 0.0942321776107411,
+  "brier_CI_low": 0.08461285313373478,
+  "brier_CI_high": 0.10497193335834554,
+  "constant_half_brier": 0.25
+}

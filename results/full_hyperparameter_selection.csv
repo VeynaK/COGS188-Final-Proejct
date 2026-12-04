@@ -1,0 +1,7 @@
+method,alpha,decay,value
+Q-learning,0.01,True,0.48896879847702196
+Q-learning,0.05,True,0.49141762291353247
+Q-learning,0.1,True,0.48941638175717866
+Q-learning,0.05,False,0.4878722248578164
+Monte Carlo,0.05,True,0.48630139447468423
+Monte Carlo,0.05,False,0.4880761608972191

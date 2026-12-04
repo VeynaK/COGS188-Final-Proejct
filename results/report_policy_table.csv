@@ -1,0 +1,6 @@
+Policy,Exact value %,Simulated %,95% low,95% high,DP agreement %
+DP,54.04,54.56,53.61,55.51,100.0
+Monte Carlo,50.99,50.94,49.99,51.89,43.9
+Q-learning,50.71,50.82,49.88,51.77,53.1
+Always normal,49.4,49.7,48.75,50.65,28.25
+Observed proxy,49.26,49.35,48.39,50.31,32.96
